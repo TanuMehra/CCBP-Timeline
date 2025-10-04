@@ -1,0 +1,23 @@
+/* Write your CSS here */
+.list-items {
+  display: flex;
+  flex-wrap: wrap;
+  list-style-type: none;
+}
+.items {
+  background-color: #749bc5;
+  border: 0px;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* Write your CSS here */
+.flex-item {
+  display: flex;
+  justify-content: space-between;
+}
+.duration {
+  display: flex;
+  margin: 10px;
+}

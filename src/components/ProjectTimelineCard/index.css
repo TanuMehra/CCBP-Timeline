@@ -1,0 +1,13 @@
+/* Write your CSS here */
+.flex-item {
+  display: flex;
+  justify-content: space-between;
+}
+.duration {
+  display: flex;
+  margin: 10px;
+}
+.img {
+  height: 40%;
+  width: 60%;
+}
